@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>شمس عمّان للطاقة الذكية | صفّر فاتورة الكهرباء في منزلك</title>
+<meta name="description" content="تركيب أنظمة الطاقة الشمسية للمنازل في عمّان والمحافظات. احسب توفيرك خلال ثوانٍ واحصل على عرض سعر رسمي.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#0F172A;
+    --navy-soft:#1E293B;
+    --emerald:#10B981;
+    --emerald-dark:#059669;
+    --gold:#F59E0B;
+    --gold-soft:#FEF3C7;
+    --bg:#F8FAFC;
+    --card:#FFFFFF;
+    --text:#1E293B;
+    --muted:#64748B;
+    --border:#E2E8F0;
+    --danger:#DC2626;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:'Cairo',sans-serif;
+    background:var(--bg);
+    color:var(--text);
+    line-height:1.7;
+    padding-bottom:0;
+  }
+  @media (max-width:767px){ body{padding-bottom:76px} }
+  .container{max-width:1100px;margin:0 auto;padding:0 20px}
+
+  /* ===== Header ===== */
+  header{
+    position:sticky;top:0;z-index:50;
+    background:rgba(15,23,42,.96);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid rgba(255,255,255,.08);
+  }
+  .header-inner{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 20px;max-width:1100px;margin:0 auto;flex-wrap:wrap}
+  .logo{display:flex;align-items:center;gap:10px;color:#fff;font-weight:900;font-size:1.15rem;text-decoration:none}
+  .logo .sun{width:34px;height:34px;flex:none;display:grid;place-items:center;background:linear-gradient(135deg,var(--gold),#FBBF24);border-radius:10px;font-size:1.1rem}
+  .trust-badge{color:#FDE68A;font-size:.78rem;font-weight:600;display:flex;align-items:center;gap:6px}
+  .header-wa{
+    display:inline-flex;align-items:center;gap:8px;
+    background:var(--emerald);color:#fff;font-weight:800;font-size:.85rem;
+    padding:9px 18px;border-radius:999px;text-decoration:none;transition:background .2s;
+  }
+  .header-wa:hover{background:var(--emerald-dark)}
+  @media (max-width:640px){ .trust-badge{display:none} .header-wa{padding:8px 14px;font-size:.8rem} }
+
+  /* ===== Hero ===== */
+  .hero{
+    background:linear-gradient(160deg,var(--navy) 0%,#132039 55%,#0B3B2E 100%);
+    color:#fff;padding:72px 0 84px;position:relative;overflow:hidden;
+  }
+  .hero::after{
+    content:"";position:absolute;left:-120px;top:-120px;width:380px;height:380px;border-radius:50%;
+    background:radial-gradient(circle,rgba(245,158,11,.25),transparent 70%);
+  }
+  .hero-content{position:relative;z-index:1;max-width:720px}
+  .hero h1{font-size:2.5rem;font-weight:900;line-height:1.35;margin-bottom:18px}
+  .hero h1 .highlight{color:var(--gold)}
+  .hero p{font-size:1.1rem;color:#CBD5E1;margin-bottom:30px;max-width:600px}
+  .hero-cta{
+    display:inline-flex;align-items:center;gap:10px;
+    background:var(--emerald);color:#fff;font-weight:800;font-size:1.05rem;
+    padding:15px 34px;border-radius:14px;text-decoration:none;
+    box-shadow:0 8px 24px rgba(16,185,129,.35);transition:transform .15s,background .2s;
+  }
+  .hero-cta:hover{background:var(--emerald-dark);transform:translateY(-2px)}
+  .hero-stats{display:flex;gap:36px;margin-top:48px;flex-wrap:wrap}
+  .stat .num{font-size:1.7rem;font-weight:900;color:var(--gold)}
+  .stat .lbl{font-size:.88rem;color:#94A3B8}
+  @media (max-width:640px){
+    .hero{padding:52px 0 64px}
+    .hero h1{font-size:1.75rem}
+    .hero-stats{gap:22px}
+  }
+
+  /* ===== Sections ===== */
+  section{padding:64px 0}
+  .section-title{text-align:center;font-size:1.9rem;font-weight:900;color:var(--navy);margin-bottom:10px}
+  .section-sub{text-align:center;color:var(--muted);margin-bottom:44px;font-size:1rem}
+  @media (max-width:640px){ .section-title{font-size:1.45rem} section{padding:48px 0} }
+
+  /* ===== Calculator ===== */
+  .calc-wrap{background:var(--card);border:1px solid var(--border);border-radius:24px;box-shadow:0 20px 50px rgba(15,23,42,.08);overflow:hidden;display:grid;grid-template-columns:1.15fr 1fr}
+  @media (max-width:860px){ .calc-wrap{grid-template-columns:1fr} }
+  .calc-inputs{padding:38px}
+  .calc-results{background:linear-gradient(165deg,var(--navy),#152238);color:#fff;padding:38px;display:flex;flex-direction:column}
+  .field{margin-bottom:26px}
+  .field label{display:block;font-weight:800;color:var(--navy);margin-bottom:10px;font-size:.98rem}
+  .bill-value{display:inline-block;background:var(--gold-soft);color:#92400E;font-weight:900;padding:2px 14px;border-radius:8px;margin-inline-start:8px;font-size:1.05rem}
+  input[type=range]{
+    width:100%;height:8px;-webkit-appearance:none;appearance:none;
+    background:linear-gradient(to left,var(--emerald) var(--fill,25%),#E2E8F0 var(--fill,25%));
+    border-radius:99px;outline:none;cursor:pointer;
+  }
+  input[type=range]::-webkit-slider-thumb{
+    -webkit-appearance:none;appearance:none;width:26px;height:26px;border-radius:50%;
+    background:#fff;border:5px solid var(--emerald);box-shadow:0 2px 8px rgba(0,0,0,.2);cursor:grab;
+  }
+  input[type=range]::-moz-range-thumb{width:22px;height:22px;border-radius:50%;background:#fff;border:5px solid var(--emerald);cursor:grab}
+  .range-marks{display:flex;justify-content:space-between;font-size:.75rem;color:var(--muted);margin-top:6px}
+  select,input[type=text],input[type=tel]{
+    width:100%;padding:13px 16px;border:1.5px solid var(--border);border-radius:12px;
+    font-family:inherit;font-size:1rem;background:#fff;color:var(--text);transition:border-color .2s;
+  }
+  select:focus,input[type=text]:focus,input[type=tel]:focus{outline:none;border-color:var(--emerald)}
+  input.invalid{border-color:var(--danger)}
+  .field-error{color:var(--danger);font-size:.82rem;font-weight:600;margin-top:6px;display:none}
+  .field-error.show{display:block}
+
+  .result-row{display:flex;justify-content:space-between;align-items:baseline;padding:13px 0;border-bottom:1px dashed rgba(255,255,255,.15)}
+  .result-row .k{color:#94A3B8;font-size:.92rem}
+  .result-row .v{font-weight:900;font-size:1.35rem;color:#fff}
+  .result-row .v small{font-size:.8rem;font-weight:600;color:#94A3B8}
+  .result-row.savings .v{color:var(--emerald)}
+  .calc-note{font-size:.78rem;color:#64748B;margin-top:14px}
+
+  .price-lock{margin-top:26px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:24px;text-align:center}
+  .price-lock .lock-ic{font-size:1.7rem}
+  .price-lock p{color:#CBD5E1;font-size:.92rem;margin:8px 0 0}
+  .lead-form{margin-top:26px;display:none}
+  .lead-form.show{display:block}
+  .lead-form .field label{color:#E2E8F0;font-size:.9rem}
+  .lead-form input,.lead-form select{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.18);color:#fff}
+  .lead-form input::placeholder{color:#64748B}
+  .lead-form select option{color:var(--text)}
+  .btn-primary{
+    width:100%;border:none;cursor:pointer;font-family:inherit;
+    background:var(--emerald);color:#fff;font-weight:900;font-size:1.05rem;
+    padding:15px;border-radius:14px;transition:background .2s,transform .15s;
+  }
+  .btn-primary:hover{background:var(--emerald-dark);transform:translateY(-1px)}
+  .btn-gold{background:var(--gold);color:var(--navy)}
+  .btn-gold:hover{background:#D97706;color:#fff}
+
+  .offer{display:none;margin-top:26px;background:rgba(16,185,129,.1);border:1px solid rgba(16,185,129,.35);border-radius:16px;padding:24px}
+  .offer.show{display:block}
+  .offer h3{font-size:1.05rem;font-weight:900;color:var(--emerald);margin-bottom:14px;text-align:center}
+  .offer-price{text-align:center;margin-bottom:16px}
+  .offer-price .amount{font-size:2.2rem;font-weight:900;color:var(--gold)}
+  .offer-price .per{font-size:.82rem;color:#94A3B8}
+  .offer-lines{font-size:.9rem;color:#E2E8F0;margin-bottom:18px}
+  .offer-lines div{display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px dashed rgba(255,255,255,.12)}
+  .offer-lines span:last-child{font-weight:800}
+  .offer .wa-note{text-align:center;font-size:.8rem;color:#94A3B8;margin-top:12px}
+
+  /* ===== Case studies ===== */
+  .cases{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  @media (max-width:860px){ .cases{grid-template-columns:1fr} }
+  .case-card{background:var(--card);border:1px solid var(--border);border-radius:20px;overflow:hidden;box-shadow:0 8px 24px rgba(15,23,42,.06)}
+  .case-head{background:linear-gradient(135deg,var(--navy),#1B2A45);color:#fff;padding:18px 22px}
+  .case-head .area{font-weight:900;font-size:1.1rem}
+  .case-head .type{font-size:.82rem;color:#94A3B8}
+  .case-body{padding:22px}
+  .case-bills{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:16px}
+  .bill-box{text-align:center;flex:1;border-radius:14px;padding:12px 8px}
+  .bill-box.before{background:#FEF2F2;color:#991B1B}
+  .bill-box.after{background:#ECFDF5;color:#065F46}
+  .bill-box .b-num{font-size:1.5rem;font-weight:900}
+  .bill-box .b-lbl{font-size:.75rem;font-weight:700}
+  .bill-arrow{font-size:1.4rem;color:var(--emerald);font-weight:900}
+  .case-meta{font-size:.85rem;color:var(--muted);display:flex;flex-direction:column;gap:4px}
+  .case-meta b{color:var(--text)}
+
+  /* ===== FAQ ===== */
+  .faq{max-width:760px;margin:0 auto}
+  .faq-item{background:var(--card);border:1px solid var(--border);border-radius:16px;margin-bottom:12px;overflow:hidden}
+  .faq-q{
+    width:100%;background:none;border:none;cursor:pointer;font-family:inherit;text-align:start;
+    display:flex;justify-content:space-between;align-items:center;gap:14px;
+    padding:18px 22px;font-size:1rem;font-weight:800;color:var(--navy);
+  }
+  .faq-q .chev{flex:none;transition:transform .25s;color:var(--emerald);font-size:1.1rem}
+  .faq-item.open .faq-q .chev{transform:rotate(180deg)}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--muted);font-size:.94rem}
+  .faq-a > div{padding:0 22px 20px}
+
+  /* ===== Final CTA band ===== */
+  .final-band{background:linear-gradient(135deg,var(--emerald),#0D9488);color:#fff;text-align:center;padding:56px 20px}
+  .final-band h2{font-size:1.8rem;font-weight:900;margin-bottom:12px}
+  .final-band p{color:#D1FAE5;margin-bottom:26px}
+  .final-band .hero-cta{background:var(--navy);box-shadow:0 8px 24px rgba(15,23,42,.3)}
+  .final-band .hero-cta:hover{background:#000}
+
+  /* ===== Footer ===== */
+  footer{background:var(--navy);color:#94A3B8;padding:36px 0;font-size:.85rem}
+  footer .f-inner{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
+  footer .f-name{color:#fff;font-weight:900;font-size:1rem}
+  footer a{color:var(--emerald);text-decoration:none}
+
+  /* ===== Sticky mobile CTA ===== */
+  .sticky-cta{
+    display:none;position:fixed;bottom:0;inset-inline:0;z-index:60;
+    background:rgba(15,23,42,.97);backdrop-filter:blur(8px);
+    padding:12px 16px;border-top:1px solid rgba(255,255,255,.1);
+  }
+  .sticky-cta a{
+    display:flex;align-items:center;justify-content:center;gap:10px;
+    background:var(--emerald);color:#fff;font-weight:900;font-size:1rem;
+    padding:14px;border-radius:14px;text-decoration:none;
+  }
+  @media (max-width:767px){ .sticky-cta{display:block} }
+</style>
+</head>
+<body>
+
+<!-- ===== Header ===== -->
+<header>
+  <div class="header-inner">
+    <a class="logo" href="#top"><span class="sun">☀️</span><span data-company>شمس عمّان للطاقة الذكية</span></a>
+    <span class="trust-badge">🛡️ معاينة هندسية مجانية في عمّان والمحافظات</span>
+    <a class="header-wa" id="headerWa" href="#" target="_blank" rel="noopener">💬 واتساب</a>
+  </div>
+</header>
+
+<!-- ===== Hero ===== -->
+<section class="hero" id="top" style="padding-top:72px">
+  <div class="container">
+    <div class="hero-content">
+      <h1>صفّر فاتورة الكهرباء في منزلك بعمّان <span class="highlight">واستثمر سطح بيتك بذكاء</span></h1>
+      <p>أنظمة طاقة شمسية مصممة هندسياً لبيتك بالتحديد: توريد وتركيب ومتابعة معاملات شركة الكهرباء من الألف للياء. احسب توفيرك خلال ٣٠ ثانية واحصل على عرض سعر رسمي.</p>
+      <a class="hero-cta" href="#calculator">⚡ احسب توفيرك الآن</a>
+      <div class="hero-stats">
+        <div class="stat"><div class="num">+450</div><div class="lbl">منزل مركّب في الأردن</div></div>
+        <div class="stat"><div class="num">25 سنة</div><div class="lbl">كفالة أداء على الألواح</div></div>
+        <div class="stat"><div class="num">تقسيط</div><div class="lbl">خطط دفع مريحة متوفرة</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Calculator ===== -->
+<section id="calculator">
+  <div class="container">
+    <h2 class="section-title">حاسبة التكلفة والتوفير</h2>
+    <p class="section-sub">حرّك المؤشر وشوف حجم النظام المناسب لبيتك والوفر السنوي المتوقع، فوراً.</p>
+    <div class="calc-wrap">
+      <div class="calc-inputs">
+        <div class="field">
+          <label for="bill">فاتورة الكهرباء الشهرية <span class="bill-value"><span id="billOut">120</span> د.أ</span></label>
+          <input type="range" id="bill" min="30" max="400" step="5" value="120" aria-describedby="billOut">
+          <div class="range-marks"><span>30 د.أ</span><span>400 د.أ</span></div>
+        </div>
+        <div class="field">
+          <label for="ptype">نوع العقار</label>
+          <select id="ptype">
+            <option value="فيلا / منزل مستقل" selected>فيلا / منزل مستقل</option>
+            <option value="روف / شقة مع سطح">روف / شقة مع سطح</option>
+            <option value="منشأة تجارية">تجاري</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="region">المنطقة</label>
+          <select id="region">
+            <option value="عمّان الغربية" selected>عمّان الغربية</option>
+            <option value="عمّان الشرقية">عمّان الشرقية</option>
+            <option value="الزرقاء">الزرقاء</option>
+            <option value="إربد">إربد</option>
+            <option value="السلط">السلط</option>
+            <option value="أخرى">أخرى</option>
+          </select>
+        </div>
+        <p class="calc-note">النتائج تقديرية مبنية على متوسط أسعار وتعرفة الكهرباء الحالية في الأردن، والعرض الرسمي يعتمد على المعاينة الهندسية المجانية.</p>
+      </div>
+      <div class="calc-results">
+        <div class="result-row"><span class="k">حجم النظام المقترح</span><span class="v"><span id="kwOut">7.5</span> <small>كيلوواط</small></span></div>
+        <div class="result-row"><span class="k">المساحة المطلوبة تقريباً</span><span class="v"><span id="areaOut">53</span> <small>م²</small></span></div>
+        <div class="result-row savings"><span class="k">الوفر السنوي المتوقع</span><span class="v"><span id="saveOut">1,344</span> <small>د.أ / سنة</small></span></div>
+
+        <div class="price-lock" id="priceLock">
+          <div class="lock-ic">🔒</div>
+          <p><strong>السعر التقديري لنظامك جاهز.</strong><br>أدخل بياناتك ويظهر لك فوراً مع رابط واتساب مباشر لمهندسينا.</p>
+          <button class="btn-primary btn-gold" id="showFormBtn" style="margin-top:16px">اعرض السعر التقديري</button>
+        </div>
+
+        <form class="lead-form" id="leadForm" novalidate>
+          <div class="field">
+            <label for="name">الاسم الكامل</label>
+            <input type="text" id="name" placeholder="مثال: محمد أحمد الخطيب" autocomplete="name">
+            <div class="field-error" id="nameErr">الرجاء إدخال الاسم الكامل</div>
+          </div>
+          <div class="field">
+            <label for="phone">رقم الموبايل الأردني</label>
+            <input type="tel" id="phone" placeholder="07XXXXXXXX" dir="ltr" style="text-align:end" inputmode="numeric" maxlength="10" autocomplete="tel-national">
+            <div class="field-error" id="phoneErr">أدخل رقماً أردنياً صحيحاً يبدأ بـ 079 أو 078 أو 077 (10 أرقام)</div>
+          </div>
+          <div class="field">
+            <label for="calltime">وقت الاتصال المفضل</label>
+            <select id="calltime">
+              <option value="صباحاً (9 - 12)">صباحاً (9 - 12)</option>
+              <option value="ظهراً (12 - 3)">ظهراً (12 - 3)</option>
+              <option value="عصراً (3 - 6)">عصراً (3 - 6)</option>
+              <option value="مساءً (6 - 9)">مساءً (6 - 9)</option>
+            </select>
+          </div>
+          <button type="submit" class="btn-primary">احصل على عرض السعر الرسمي الآن</button>
+        </form>
+
+        <div class="offer" id="offer" aria-live="polite">
+          <h3>✅ عرضك التقديري جاهز</h3>
+          <div class="offer-price">
+            <div class="amount" id="offerPrice">0 د.أ</div>
+            <div class="per">سعر تقديري شامل التوريد والتركيب (يُعتمد نهائياً بعد المعاينة)</div>
+          </div>
+          <div class="offer-lines">
+            <div><span>حجم النظام</span><span id="offKw">—</span></div>
+            <div><span>الوفر السنوي المتوقع</span><span id="offSave">—</span></div>
+            <div><span>فترة استرداد رأس المال</span><span id="offPayback">—</span></div>
+            <div><span>العميل</span><span id="offName">—</span></div>
+          </div>
+          <a class="btn-primary" id="waSend" href="#" target="_blank" rel="noopener" style="display:flex;align-items:center;justify-content:center;gap:10px;text-decoration:none">📲 أرسل طلبك واتساب لمهندسينا</a>
+          <p class="wa-note">بالضغط على الزر ينفتح واتساب برسالة جاهزة فيها كل تفاصيل حاسبتك، فقط اضغط إرسال.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Case studies ===== -->
+<section id="cases" style="background:#fff">
+  <div class="container">
+    <h2 class="section-title">بيوت في عمّان صفّرت فواتيرها</h2>
+    <p class="section-sub">نتائج حقيقية من مشاريع مركّبة: الفاتورة قبل التركيب وبعده.</p>
+    <div class="cases">
+      <div class="case-card">
+        <div class="case-head"><div class="area">خلدا</div><div class="type">فيلا عائلية</div></div>
+        <div class="case-body">
+          <div class="case-bills">
+            <div class="bill-box before"><div class="b-num">140</div><div class="b-lbl">د.أ / شهر قبل</div></div>
+            <div class="bill-arrow">←</div>
+            <div class="bill-box after"><div class="b-num">4</div><div class="b-lbl">د.أ / شهر بعد</div></div>
+          </div>
+          <div class="case-meta">
+            <div>حجم النظام: <b>8.8 كيلوواط</b></div>
+            <div>الوفر السنوي: <b>~1,570 د.أ</b></div>
+            <div>مدة التركيب: <b>3 أيام</b></div>
+          </div>
+        </div>
+      </div>
+      <div class="case-card">
+        <div class="case-head"><div class="area">عبدون</div><div class="type">منزل مستقل</div></div>
+        <div class="case-body">
+          <div class="case-bills">
+            <div class="bill-box before"><div class="b-num">95</div><div class="b-lbl">د.أ / شهر قبل</div></div>
+            <div class="bill-arrow">←</div>
+            <div class="bill-box after"><div class="b-num">3</div><div class="b-lbl">د.أ / شهر بعد</div></div>
+          </div>
+          <div class="case-meta">
+            <div>حجم النظام: <b>6 كيلوواط</b></div>
+            <div>الوفر السنوي: <b>~1,060 د.أ</b></div>
+            <div>مدة التركيب: <b>يومان</b></div>
+          </div>
+        </div>
+      </div>
+      <div class="case-card">
+        <div class="case-head"><div class="area">مرج الحمام</div><div class="type">روف / سطح مشترك</div></div>
+        <div class="case-body">
+          <div class="case-bills">
+            <div class="bill-box before"><div class="b-num">210</div><div class="b-lbl">د.أ / شهر قبل</div></div>
+            <div class="bill-arrow">←</div>
+            <div class="bill-box after"><div class="b-num">6</div><div class="b-lbl">د.أ / شهر بعد</div></div>
+          </div>
+          <div class="case-meta">
+            <div>حجم النظام: <b>13 كيلوواط</b></div>
+            <div>الوفر السنوي: <b>~2,350 د.أ</b></div>
+            <div>مدة التركيب: <b>4 أيام</b></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FAQ ===== -->
+<section id="faq">
+  <div class="container">
+    <h2 class="section-title">أسئلة شائعة</h2>
+    <p class="section-sub">كل اللي بدو يعرفه صاحب البيت قبل ما يركّب.</p>
+    <div class="faq">
+      <div class="faq-item">
+        <button class="faq-q" type="button"><span>هل يعمل النظام الشمسي بكفاءة في الشتاء وأيام الغيم؟</span><span class="chev">⌄</span></button>
+        <div class="faq-a"><div>نعم. الإنتاج ينخفض في الشتاء لكنه لا يتوقف أبداً، والأردن يتمتع بأكثر من 300 يوم مشمس سنوياً. نصمم النظام على أساس متوسط الإنتاج السنوي، وفائض إنتاج الصيف يعوّض الشتاء تلقائياً عبر نظام صافي القياس مع شركة الكهرباء.</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button"><span>من يتولى معاملات شركة الكهرباء والرخص؟</span><span class="chev">⌄</span></button>
+        <div class="faq-a"><div>نحن ننجز كل شيء عنك: طلب الربط، الرخصة، الفحص الفني، وتركيب عداد صافي القياس. لن تحتاج لمراجعة أي جهة رسمية بنفسك، ونبقيك على اطلاع بكل خطوة.</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button"><span>ما هي الكفالة التي أحصل عليها؟</span><span class="chev">⌄</span></button>
+        <div class="faq-a"><div>كفالة أداء 25 سنة على الألواح الشمسية، 10 سنوات على الانفرتر، و5 سنوات كفالة على أعمال التركيب. كما نوفر خدمة صيانة وتنظيف دورية اختيارية للحفاظ على أعلى إنتاجية.</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button"><span>هل يوجد تقسيط أو تمويل؟</span><span class="chev">⌄</span></button>
+        <div class="faq-a"><div>نعم، نتعاون مع بنوك ومؤسسات تمويل محلية لتوفير خطط تقسيط مريحة. في كثير من الحالات يكون القسط الشهري أقل من قيمة فاتورتك الحالية، أي أنك توفر من أول شهر.</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button"><span>كم تستغرق مدة التركيب؟</span><span class="chev">⌄</span></button>
+        <div class="faq-a"><div>التركيب الفني على السطح يستغرق من 2 إلى 4 أيام فقط. أما المعاملات الرسمية وربط العداد فتستغرق عادة من 4 إلى 8 أسابيع نتابعها نحن عنك حتى تشغيل النظام بالكامل.</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Final CTA ===== -->
+<div class="final-band">
+  <h2>سطح بيتك كنز… بلّش استثمره اليوم</h2>
+  <p>معاينة هندسية مجانية في عمّان والمحافظات، وعرض سعر رسمي خلال 24 ساعة.</p>
+  <a class="hero-cta" href="#calculator">⚡ احسب توفيرك واحصل على عرضك</a>
+</div>
+
+<!-- ===== Footer ===== -->
+<footer>
+  <div class="container f-inner">
+    <div>
+      <div class="f-name" data-company>شمس عمّان للطاقة الذكية</div>
+      <div>تركيب أنظمة طاقة شمسية للمنازل — عمّان، الأردن</div>
+    </div>
+    <div>© <span id="year"></span> <span data-company>شمس عمّان للطاقة الذكية</span>. جميع الحقوق محفوظة.</div>
+  </div>
+</footer>
+
+<!-- ===== Sticky mobile CTA ===== -->
+<div class="sticky-cta">
+  <a href="#calculator">⚡ احسب توفيرك واحصل على عرض سعر مجاني</a>
+</div>
+
+<script>
+/* ============================================================
+   ⚙️ إعدادات الموقع — عدّل هنا فقط عند بيع الموقع لعميل جديد:
+   1) COMPANY_NAME    = اسم الشركة (يظهر في الهيدر والفوتر ورسالة واتساب)
+   2) WHATSAPP_NUMBER = رقم واتساب العميل بالصيغة الدولية بدون + (مثال: 96279XXXXXXX)
+   3) WEBHOOK_URL     = رابط لاستقبال بيانات الطلبات (Google Sheet / Formspree / أي Webhook) — اتركه فارغاً للاكتفاء بواتساب
+   ============================================================ */
+const COMPANY_NAME    = "شمس عمّان للطاقة الذكية";
+const WHATSAPP_NUMBER = "962790000000";
+const WEBHOOK_URL     = "";
+const PRICE_PER_KW    = 550; /* د.أ لكل كيلوواط — متوسط سعر السوق شامل التوريد والتركيب */
+
+document.getElementById('year').textContent = new Date().getFullYear();
+document.querySelectorAll('[data-company]').forEach(el => el.textContent = COMPANY_NAME);
+
+const bill   = document.getElementById('bill');
+const ptype  = document.getElementById('ptype');
+const region = document.getElementById('region');
+const billOut = document.getElementById('billOut');
+const kwOut   = document.getElementById('kwOut');
+const areaOut = document.getElementById('areaOut');
+const saveOut = document.getElementById('saveOut');
+
+const fmt = n => n.toLocaleString('en-US');
+const state = { bill: 120, kw: 7.5, area: 53, save: 1344 };
+
+function recalc(){
+  const b = parseInt(bill.value, 10);
+  const kw = Math.round((b / 16) * 10) / 10;   // الفاتورة / 16 مقرباً لمنزلة عشرية
+  const area = Math.round(kw * 7);             // الكيلوواط × 7 متر مربع
+  const save = Math.round(b * 11.2);           // الفاتورة × 11.2 د.أ وفر سنوي
+  state.bill = b; state.kw = kw; state.area = area; state.save = save;
+  billOut.textContent = b;
+  kwOut.textContent = kw.toFixed(1);
+  areaOut.textContent = fmt(area);
+  saveOut.textContent = fmt(save);
+  bill.style.setProperty('--fill', ((b - 30) / 370 * 100) + '%');
+}
+bill.addEventListener('input', recalc);
+recalc();
+
+/* زر واتساب السريع في الهيدر */
+document.getElementById('headerWa').href =
+  'https://wa.me/' + WHATSAPP_NUMBER + '?text=' +
+  encodeURIComponent('مرحباً ' + COMPANY_NAME + '، أرغب بالاستفسار عن تركيب نظام طاقة شمسية لمنزلي.');
+
+/* إظهار نموذج الطلب */
+const priceLock = document.getElementById('priceLock');
+const leadForm  = document.getElementById('leadForm');
+document.getElementById('showFormBtn').addEventListener('click', () => {
+  priceLock.style.display = 'none';
+  leadForm.classList.add('show');
+  document.getElementById('name').focus();
+});
+
+/* التحقق من رقم الموبايل الأردني: 079 / 078 / 077 + 7 أرقام */
+const JO_MOBILE = /^07[789]\d{7}$/;
+
+leadForm.addEventListener('submit', async (e) => {
+  e.preventDefault();
+  const name  = document.getElementById('name');
+  const phone = document.getElementById('phone');
+  const nameErr  = document.getElementById('nameErr');
+  const phoneErr = document.getElementById('phoneErr');
+  let ok = true;
+
+  const cleanPhone = phone.value.replace(/[\s-]/g, '');
+  if (name.value.trim().length < 3) { name.classList.add('invalid'); nameErr.classList.add('show'); ok = false; }
+  else { name.classList.remove('invalid'); nameErr.classList.remove('show'); }
+  if (!JO_MOBILE.test(cleanPhone)) { phone.classList.add('invalid'); phoneErr.classList.add('show'); ok = false; }
+  else { phone.classList.remove('invalid'); phoneErr.classList.remove('show'); }
+  if (!ok) return;
+
+  const callTime = document.getElementById('calltime').value;
+  const price = Math.round(state.kw * PRICE_PER_KW / 10) * 10;
+  const payback = (price / state.save).toFixed(1);
+
+  document.getElementById('offerPrice').textContent = fmt(price) + ' د.أ';
+  document.getElementById('offKw').textContent  = state.kw.toFixed(1) + ' كيلوواط';
+  document.getElementById('offSave').textContent = fmt(state.save) + ' د.أ / سنة';
+  document.getElementById('offPayback').textContent = 'حوالي ' + payback + ' سنوات';
+  document.getElementById('offName').textContent = name.value.trim();
+
+  const msg =
+    'طلب عرض سعر — ' + COMPANY_NAME + '\n' +
+    '———————————\n' +
+    'الاسم: ' + name.value.trim() + '\n' +
+    'الموبايل: ' + cleanPhone + '\n' +
+    'وقت الاتصال المفضل: ' + callTime + '\n' +
+    '———————————\n' +
+    'فاتورة الكهرباء الشهرية: ' + state.bill + ' د.أ\n' +
+    'نوع العقار: ' + ptype.value + '\n' +
+    'المنطقة: ' + region.value + '\n' +
+    '———————————\n' +
+    'حجم النظام المقترح: ' + state.kw.toFixed(1) + ' كيلوواط\n' +
+    'المساحة المطلوبة: ' + state.area + ' م²\n' +
+    'الوفر السنوي المتوقع: ' + fmt(state.save) + ' د.أ\n' +
+    'السعر التقديري: ' + fmt(price) + ' د.أ\n' +
+    '———————————\n' +
+    'أرغب بحجز معاينة هندسية مجانية.';
+
+  document.getElementById('waSend').href =
+    'https://wa.me/' + WHATSAPP_NUMBER + '?text=' + encodeURIComponent(msg);
+
+  leadForm.style.display = 'none';
+  document.getElementById('offer').classList.add('show');
+  document.getElementById('offer').scrollIntoView({behavior:'smooth', block:'center'});
+
+  /* إرسال نسخة من الطلب إلى Webhook / Google Sheet إن وُجد */
+  if (WEBHOOK_URL) {
+    try {
+      await fetch(WEBHOOK_URL, {
+        method: 'POST',
+        mode: 'no-cors',
+        headers: {'Content-Type': 'application/json'},
+        body: JSON.stringify({
+          name: name.value.trim(), phone: cleanPhone, call_time: callTime,
+          monthly_bill_jod: state.bill, property_type: ptype.value, region: region.value,
+          system_kw: state.kw, area_m2: state.area, annual_saving_jod: state.save,
+          estimated_price_jod: price, page: location.href, ts: new Date().toISOString()
+        })
+      });
+    } catch(_) {}
+  }
+});
+
+/* أكورديون الأسئلة الشائعة */
+document.querySelectorAll('.faq-item').forEach(item => {
+  const q = item.querySelector('.faq-q');
+  const a = item.querySelector('.faq-a');
+  q.addEventListener('click', () => {
+    const open = item.classList.toggle('open');
+    a.style.maxHeight = open ? a.scrollHeight + 'px' : '0';
+  });
+});
+</script>
+</body>
+</html>
