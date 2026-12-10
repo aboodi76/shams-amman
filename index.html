@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>شمس عمّان للطاقة الذكية | صفّر فاتورة الكهرباء في منزلك</title>
-<meta name="description" content="تركيب أنظمة الطاقة الشمسية للمنازل في عمّان والمحافظات. احسب توفيرك خلال ثوانٍ واحصل على عرض سعر رسمي.">
+<title>شمس عمّان | موقع تجريبي لعرض الفكرة</title>
+<meta name="description" content="نموذج تجريبي لصفحة شركات تركيب الطاقة الشمسية، مع حاسبة توضيحية ومعاينة لزر واتساب بدون إرسال.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
@@ -209,6 +209,9 @@
     padding:14px;border-radius:14px;text-decoration:none;
   }
   @media (max-width:767px){ .sticky-cta{display:block} }
+  .demo-banner{background:#fef3c7;color:#422006;padding:11px 16px;text-align:center;font-size:1rem;line-height:1.5;font-weight:900}
+  .demo-banner span{display:block;font-size:.82rem;font-weight:700}
+  #demoContact {scroll-margin-top:118px}
 </style>
 </head>
 <body>
@@ -217,23 +220,20 @@
 <header>
   <div class="header-inner">
     <a class="logo" href="#top"><span class="sun">☀️</span><span data-company>شمس عمّان للطاقة الذكية</span></a>
-    <span class="trust-badge">🛡️ معاينة هندسية مجانية في عمّان والمحافظات</span>
-    <a class="header-wa" id="headerWa" href="#" target="_blank" rel="noopener">💬 واتساب</a>
+    <span class="trust-badge">عرض توضيحي لشركات الطاقة الشمسية</span>
+    <a class="header-wa" id="headerWa" href="#demoContact">واتساب تجريبي</a>
   </div>
 </header>
+<div class="demo-banner">موقع تجريبي لعرض الفكرة<span>مش شركة تركيب. النتائج والأرقام للتوضيح فقط.</span></div>
 
 <!-- ===== Hero ===== -->
 <section class="hero" id="top" style="padding-top:72px">
   <div class="container">
     <div class="hero-content">
-      <h1>صفّر فاتورة الكهرباء في منزلك بعمّان <span class="highlight">واستثمر سطح بيتك بذكاء</span></h1>
-      <p>أنظمة طاقة شمسية مصممة هندسياً لبيتك بالتحديد: توريد وتركيب ومتابعة معاملات شركة الكهرباء من الألف للياء. احسب توفيرك خلال ٣٠ ثانية واحصل على عرض سعر رسمي.</p>
+      <h1>كيف ممكن توفّر بالطاقة الشمسية؟ <span class="highlight">جرّب الحاسبة التوضيحية</span></h1>
+      <p>هيك بتقدر شركة تركيب تعرض تقدير مبدئي للتوفير وتسهّل على الزبون طلب عرض سعر.</p>
       <a class="hero-cta" href="#calculator">⚡ احسب توفيرك الآن</a>
-      <div class="hero-stats">
-        <div class="stat"><div class="num">+450</div><div class="lbl">منزل مركّب في الأردن</div></div>
-        <div class="stat"><div class="num">25 سنة</div><div class="lbl">كفالة أداء على الألواح</div></div>
-        <div class="stat"><div class="num">تقسيط</div><div class="lbl">خطط دفع مريحة متوفرة</div></div>
-      </div>
+
     </div>
   </div>
 </section>
@@ -269,7 +269,7 @@
             <option value="أخرى">أخرى</option>
           </select>
         </div>
-        <p class="calc-note">النتائج تقديرية مبنية على متوسط أسعار وتعرفة الكهرباء الحالية في الأردن، والعرض الرسمي يعتمد على المعاينة الهندسية المجانية.</p>
+        <p class="calc-note">أرقام افتراضية لشرح طريقة عمل الحاسبة. لا تعتمد عليها لاختيار نظام أو حساب تكلفة فعلية.</p>
       </div>
       <div class="calc-results">
         <div class="result-row"><span class="k">حجم النظام المقترح</span><span class="v"><span id="kwOut">7.5</span> <small>كيلوواط</small></span></div>
@@ -278,7 +278,7 @@
 
         <div class="price-lock" id="priceLock">
           <div class="lock-ic">🔒</div>
-          <p><strong>السعر التقديري لنظامك جاهز.</strong><br>أدخل بياناتك ويظهر لك فوراً مع رابط واتساب مباشر لمهندسينا.</p>
+          <p><strong>جرّب شكل عرض السعر.</strong><br>ما في داعي تدخل اسمك أو رقمك. ما بنرسل أي طلب من النسخة التجريبية.</p>
           <button class="btn-primary btn-gold" id="showFormBtn" style="margin-top:16px">اعرض السعر التقديري</button>
         </div>
 
@@ -302,14 +302,14 @@
               <option value="مساءً (6 - 9)">مساءً (6 - 9)</option>
             </select>
           </div>
-          <button type="submit" class="btn-primary">احصل على عرض السعر الرسمي الآن</button>
+          <button type="submit" class="btn-primary">اعرض التقدير</button>
         </form>
 
         <div class="offer" id="offer" aria-live="polite">
-          <h3>✅ عرضك التقديري جاهز</h3>
+          <h3>مثال على عرض السعر</h3>
           <div class="offer-price">
             <div class="amount" id="offerPrice">0 د.أ</div>
-            <div class="per">سعر تقديري شامل التوريد والتركيب (يُعتمد نهائياً بعد المعاينة)</div>
+            <div class="per">مبلغ توضيحي فقط، مش عرض سعر من شركة تركيب</div>
           </div>
           <div class="offer-lines">
             <div><span>حجم النظام</span><span id="offKw">—</span></div>
@@ -317,8 +317,8 @@
             <div><span>فترة استرداد رأس المال</span><span id="offPayback">—</span></div>
             <div><span>العميل</span><span id="offName">—</span></div>
           </div>
-          <a class="btn-primary" id="waSend" href="#" target="_blank" rel="noopener" style="display:flex;align-items:center;justify-content:center;gap:10px;text-decoration:none">📲 أرسل طلبك واتساب لمهندسينا</a>
-          <p class="wa-note">بالضغط على الزر ينفتح واتساب برسالة جاهزة فيها كل تفاصيل حاسبتك، فقط اضغط إرسال.</p>
+          <a class="btn-primary" id="waSend" href="#demoContact" style="display:flex;align-items:center;justify-content:center;gap:10px;text-decoration:none">معاينة زر واتساب</a>
+          <p class="wa-note">في نسخة الشركة، الزر يجهّز رسالة طلب على واتساب الشركة.</p>
         </div>
       </div>
     </div>
@@ -328,11 +328,11 @@
 <!-- ===== Case studies ===== -->
 <section id="cases" style="background:#fff">
   <div class="container">
-    <h2 class="section-title">بيوت في عمّان صفّرت فواتيرها</h2>
-    <p class="section-sub">نتائج حقيقية من مشاريع مركّبة: الفاتورة قبل التركيب وبعده.</p>
+    <h2 class="section-title">أمثلة توضيحية على تغيّر الفاتورة</h2>
+    <p class="section-sub">كل الأرقام افتراضية. الأمثلة ليست لمشاريع حقيقية ولا تضمن نفس التوفير.</p>
     <div class="cases">
       <div class="case-card">
-        <div class="case-head"><div class="area">خلدا</div><div class="type">فيلا عائلية</div></div>
+        <div class="case-head"><div class="area">مثال افتراضي ١</div><div class="type">فيلا عائلية</div></div>
         <div class="case-body">
           <div class="case-bills">
             <div class="bill-box before"><div class="b-num">140</div><div class="b-lbl">د.أ / شهر قبل</div></div>
@@ -342,12 +342,11 @@
           <div class="case-meta">
             <div>حجم النظام: <b>8.8 كيلوواط</b></div>
             <div>الوفر السنوي: <b>~1,570 د.أ</b></div>
-            <div>مدة التركيب: <b>3 أيام</b></div>
           </div>
         </div>
       </div>
       <div class="case-card">
-        <div class="case-head"><div class="area">عبدون</div><div class="type">منزل مستقل</div></div>
+        <div class="case-head"><div class="area">مثال افتراضي ٢</div><div class="type">منزل مستقل</div></div>
         <div class="case-body">
           <div class="case-bills">
             <div class="bill-box before"><div class="b-num">95</div><div class="b-lbl">د.أ / شهر قبل</div></div>
@@ -357,12 +356,11 @@
           <div class="case-meta">
             <div>حجم النظام: <b>6 كيلوواط</b></div>
             <div>الوفر السنوي: <b>~1,060 د.أ</b></div>
-            <div>مدة التركيب: <b>يومان</b></div>
           </div>
         </div>
       </div>
       <div class="case-card">
-        <div class="case-head"><div class="area">مرج الحمام</div><div class="type">روف / سطح مشترك</div></div>
+        <div class="case-head"><div class="area">مثال افتراضي ٣</div><div class="type">روف / سطح مشترك</div></div>
         <div class="case-body">
           <div class="case-bills">
             <div class="bill-box before"><div class="b-num">210</div><div class="b-lbl">د.أ / شهر قبل</div></div>
@@ -372,7 +370,6 @@
           <div class="case-meta">
             <div>حجم النظام: <b>13 كيلوواط</b></div>
             <div>الوفر السنوي: <b>~2,350 د.أ</b></div>
-            <div>مدة التركيب: <b>4 أيام</b></div>
           </div>
         </div>
       </div>
@@ -388,33 +385,35 @@
     <div class="faq">
       <div class="faq-item">
         <button class="faq-q" type="button"><span>هل يعمل النظام الشمسي بكفاءة في الشتاء وأيام الغيم؟</span><span class="chev">⌄</span></button>
-        <div class="faq-a"><div>نعم. الإنتاج ينخفض في الشتاء لكنه لا يتوقف أبداً، والأردن يتمتع بأكثر من 300 يوم مشمس سنوياً. نصمم النظام على أساس متوسط الإنتاج السنوي، وفائض إنتاج الصيف يعوّض الشتاء تلقائياً عبر نظام صافي القياس مع شركة الكهرباء.</div></div>
+        <div class="faq-a"><div>الإنتاج ممكن يقلّ في الشتاء. التقدير الفعلي بيعتمد على الموقع، الطقس، والظل.</div></div>
       </div>
       <div class="faq-item">
         <button class="faq-q" type="button"><span>من يتولى معاملات شركة الكهرباء والرخص؟</span><span class="chev">⌄</span></button>
-        <div class="faq-a"><div>نحن ننجز كل شيء عنك: طلب الربط، الرخصة، الفحص الفني، وتركيب عداد صافي القياس. لن تحتاج لمراجعة أي جهة رسمية بنفسك، ونبقيك على اطلاع بكل خطوة.</div></div>
+        <div class="faq-a"><div>اسأل شركة التركيب مين بيتابع طلب الربط والرخص والفحص، وشو بتحتاج منك.</div></div>
       </div>
       <div class="faq-item">
         <button class="faq-q" type="button"><span>ما هي الكفالة التي أحصل عليها؟</span><span class="chev">⌄</span></button>
-        <div class="faq-a"><div>كفالة أداء 25 سنة على الألواح الشمسية، 10 سنوات على الانفرتر، و5 سنوات كفالة على أعمال التركيب. كما نوفر خدمة صيانة وتنظيف دورية اختيارية للحفاظ على أعلى إنتاجية.</div></div>
+        <div class="faq-a"><div>مدة الكفالة بتعتمد على المعدات وعرض الشركة. اطلب تفاصيل كفالة الألواح والانفرتر والتركيب مكتوبة.</div></div>
       </div>
       <div class="faq-item">
         <button class="faq-q" type="button"><span>هل يوجد تقسيط أو تمويل؟</span><span class="chev">⌄</span></button>
-        <div class="faq-a"><div>نعم، نتعاون مع بنوك ومؤسسات تمويل محلية لتوفير خطط تقسيط مريحة. في كثير من الحالات يكون القسط الشهري أقل من قيمة فاتورتك الحالية، أي أنك توفر من أول شهر.</div></div>
+        <div class="faq-a"><div>خيارات التقسيط، إذا كانت متوفرة، بتعتمد على الشركة وشروط التمويل.</div></div>
       </div>
       <div class="faq-item">
         <button class="faq-q" type="button"><span>كم تستغرق مدة التركيب؟</span><span class="chev">⌄</span></button>
-        <div class="faq-a"><div>التركيب الفني على السطح يستغرق من 2 إلى 4 أيام فقط. أما المعاملات الرسمية وربط العداد فتستغرق عادة من 4 إلى 8 أسابيع نتابعها نحن عنك حتى تشغيل النظام بالكامل.</div></div>
+        <div class="faq-a"><div>المدة بتختلف حسب الموقع، حجم النظام، ومتطلبات الموافقات.</div></div>
       </div>
     </div>
   </div>
 </section>
 
 <!-- ===== Final CTA ===== -->
-<div class="final-band">
+<div class="final-band" id="demoContact">
+  <h2>واتساب في النسخة التجريبية</h2>
+  <p>ما رح ينفتح واتساب ولا تنبعت رسالة من هون. نسخة كل شركة بتتربط برقم واتساب الشركة بعد موافقتها.</p>
   <h2>سطح بيتك كنز… بلّش استثمره اليوم</h2>
-  <p>معاينة هندسية مجانية في عمّان والمحافظات، وعرض سعر رسمي خلال 24 ساعة.</p>
-  <a class="hero-cta" href="#calculator">⚡ احسب توفيرك واحصل على عرضك</a>
+  <p>جرّب تقدير التوفير وشوف كيف بتظهر خطوة التواصل للزبون.</p>
+  <a class="hero-cta" href="#calculator">⚡ جرّب حاسبة التوفير</a>
 </div>
 
 <!-- ===== Footer ===== -->
@@ -422,7 +421,7 @@
   <div class="container f-inner">
     <div>
       <div class="f-name" data-company>شمس عمّان للطاقة الذكية</div>
-      <div>تركيب أنظمة طاقة شمسية للمنازل — عمّان، الأردن</div>
+      <div>موقع تجريبي لعرض الفكرة</div>
     </div>
     <div>© <span id="year"></span> <span data-company>شمس عمّان للطاقة الذكية</span>. جميع الحقوق محفوظة.</div>
   </div>
@@ -430,7 +429,7 @@
 
 <!-- ===== Sticky mobile CTA ===== -->
 <div class="sticky-cta">
-  <a href="#calculator">⚡ احسب توفيرك واحصل على عرض سعر مجاني</a>
+  <a href="#calculator">⚡ جرّب حاسبة التوفير</a>
 </div>
 
 <script>
@@ -441,9 +440,9 @@
    3) WEBHOOK_URL     = رابط لاستقبال بيانات الطلبات (Google Sheet / Formspree / أي Webhook) — اتركه فارغاً للاكتفاء بواتساب
    ============================================================ */
 const COMPANY_NAME    = "شمس عمّان للطاقة الذكية";
-const WHATSAPP_NUMBER = "962790000000";
+const WHATSAPP_NUMBER = ""; // اتركه فارغاً للعرض التجريبي
 const WEBHOOK_URL     = "";
-const PRICE_PER_KW    = 550; /* د.أ لكل كيلوواط — متوسط سعر السوق شامل التوريد والتركيب */
+const PRICE_PER_KW    = 550; /* افتراض توضيحي بالدينار الأردني لكل كيلوواط */
 
 document.getElementById('year').textContent = new Date().getFullYear();
 document.querySelectorAll('[data-company]').forEach(el => el.textContent = COMPANY_NAME);
@@ -475,7 +474,7 @@ bill.addEventListener('input', recalc);
 recalc();
 
 /* زر واتساب السريع في الهيدر */
-document.getElementById('headerWa').href =
+if (WHATSAPP_NUMBER) document.getElementById('headerWa').href =
   'https://wa.me/' + WHATSAPP_NUMBER + '?text=' +
   encodeURIComponent('مرحباً ' + COMPANY_NAME + '، أرغب بالاستفسار عن تركيب نظام طاقة شمسية لمنزلي.');
 
@@ -484,8 +483,18 @@ const priceLock = document.getElementById('priceLock');
 const leadForm  = document.getElementById('leadForm');
 document.getElementById('showFormBtn').addEventListener('click', () => {
   priceLock.style.display = 'none';
-  leadForm.classList.add('show');
-  document.getElementById('name').focus();
+  if (WHATSAPP_NUMBER) {
+    leadForm.classList.add('show');
+    document.getElementById('name').focus();
+  } else {
+    const price = Math.round(state.kw * PRICE_PER_KW / 10) * 10;
+    document.getElementById('offerPrice').textContent = fmt(price) + ' د.أ';
+    document.getElementById('offKw').textContent = state.kw.toFixed(1) + ' كيلوواط';
+    document.getElementById('offSave').textContent = fmt(state.save) + ' د.أ / سنة';
+    document.getElementById('offPayback').textContent = 'حوالي ' + (price / state.save).toFixed(1) + ' سنوات';
+    document.getElementById('offName').textContent = 'زائر تجريبي';
+    document.getElementById('offer').classList.add('show');
+  }
 });
 
 /* التحقق من رقم الموبايل الأردني: 079 / 078 / 077 + 7 أرقام */
@@ -493,6 +502,7 @@ const JO_MOBILE = /^07[789]\d{7}$/;
 
 leadForm.addEventListener('submit', async (e) => {
   e.preventDefault();
+  if (!WHATSAPP_NUMBER) return;
   const name  = document.getElementById('name');
   const phone = document.getElementById('phone');
   const nameErr  = document.getElementById('nameErr');
